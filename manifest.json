@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Contest Countdown Timer",
+  "version": "1.0",
+  "description": "A countdown timer for tracking contest deadlines on 99designs.",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
